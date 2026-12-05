@@ -44,3 +44,5 @@ Arduino Uno üzerindeki D2, D3, D4 ve D5 pinlerine dört adet buton entegre edil
    * D4 Butonu ➔ D10 LED
    * D5 Butonu ➔ D11 LED
 Wokwi Simülasyon Bağlantıları
+GOREV 3 https://wokwi.com/projects/482564730491242497
+GOREV 4 https://wokwi.com/projects/482566757381614593
