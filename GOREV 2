@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <stdint.h>
 
-// Bit manipülasyon makroları
 #define SET_BIT(REG, BIT)    ((REG) |= (1U << (BIT)))
 #define CLR_BIT(REG, BIT)    ((REG) &= ~(1U << (BIT)))
 #define TOGGLE_BIT(REG, BIT) ((REG) ^= (1U << (BIT)))
@@ -11,23 +10,21 @@ int main() {
     uint8_t deger = 5; 
     printf("Baslangic degeri: %u\n", deger);
 
-    // 1. biti 1 yap -> 0000 0111 (7)
+    
     SET_BIT(deger, 1);
     printf("SET_BIT sonrasi: %u\n", deger);
 
-    // 2. biti 0 yap -> 0000 0011 (3)
+   
     CLR_BIT(deger, 2);
     printf("CLR_BIT sonrasi: %u\n", deger);
 
-    // 0. biti tersle -> 0000 0010 (2)
+
     TOGGLE_BIT(deger, 0);
     printf("TOGGLE_BIT sonrasi: %u\n", deger);
 
-    // 1. biti oku -> 1
     uint8_t bit_durumu = READ_BIT(deger, 1);
     printf("READ_BIT ciktisi: %u\n", bit_durumu);
 
-    // Taşma (Overflow) testi
     uint8_t max_deger = 255;
     max_deger = max_deger + 1;
     printf("uint8_t turunde 255 + 1 sonucu: %u\n", max_deger);
