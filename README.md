@@ -5,6 +5,7 @@ Görev 1 – Mesafe Verisi
  * Minimum geçerli mesafe: 15 cm
  * Maksimum geçerli mesafe: 300 cm
  * Geçerli ölçümlerin ortalaması: 75.88 cm
+
 Görev 2 – Bit Düzeyinde İşlemler ve Register Kontrolü
  * SET_BIT: İlgili bit konumunu 1 olarak ayarlar.
  * CLR_BIT: İlgili bit konumunu 0 olarak sıfırlar.
@@ -22,6 +23,7 @@ uint8_t, 8 bit genişliğinde işaretsiz bir tam sayı türüdür ve yalnızca 0
 C ve Python Davranış Farkı
  * C Dili: Sabit bellek genişliğine sahip uint8_t (8 bit) kullanıldığında 255 + 1 işlemi taşmaya yol açar ve sonuç 0 olur.
  * Python: Tam sayılar (integer) dinamik bellek yapısına sahiptir ve 8 bit gibi sabit bir üst sınırla kısıtlanmaz; bu yüzden 255 + 1 işleminin sonucu doğrudan 256 olarak hesaplanır.
+
 Görev 3 – Donanimsal led Kontrolu (Arduino)
 Arduino Uno kartının D8, D9, D10 ve D11 dijital pinlerine 4 adet LED bağlantısı gerçekleştirildi.
 Gerçekleştirilen Adımlar
@@ -29,6 +31,7 @@ Gerçekleştirilen Adımlar
  * PORTB register'ına doğrudan değer yazılarak dört LED eşzamanlı olarak açılıp kapatıldı.
  * Sola bit kaydırma (<<) operatörü yardımıyla LED'ler üzerinde yürüyen ışık efekti oluşturuldu.
  * İzlenen bit deseni: 1 → 2 → 4 → 8
+
 Görev 4 – Donanımsal Buton Okuma
 Arduino Uno üzerindeki D2, D3, D4 ve D5 pinlerine dört adet buton entegre edildi.
  * DDRD register'ı aracılığıyla PD2–PD5 pinleri giriş (input) moduna alındı.
