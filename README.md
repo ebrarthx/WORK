@@ -1,4 +1,5 @@
 Hafta 3 – Gömülü C Uygulamaları
+
 Görev 1 – Mesafe Verisi 
 10 adet ölçüm içeren bir mesafe dizisi tanımlandı. Sensör ölçüm sınırları gereği 2 cm altındaki ve 400 cm üzerindeki değerler hatalı kabul edilerek hesaplama dışı bırakıldı.
  * Minimum geçerli mesafe: 15 cm
