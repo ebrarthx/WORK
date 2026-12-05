@@ -1,4 +1,4 @@
-Hafta 3 – Gömülü C Uygulamaları
+Hafta 3 –  Gömülü C'ye Giriş: Bit ve Register Manipülasyonu
 
 Görev 1 – Mesafe Verisi 
 10 adet ölçüm içeren bir mesafe dizisi tanımlandı. Sensör ölçüm sınırları gereği 2 cm altındaki ve 400 cm üzerindeki değerler hatalı kabul edilerek hesaplama dışı bırakıldı.
