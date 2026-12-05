@@ -1,5 +1,5 @@
 Hafta 3 – Gömülü C Uygulamaları
-Görev 1 – Mesafe Verisi Filtreleme ve Analizi
+Görev 1 – Mesafe Verisi 
 10 adet ölçüm içeren bir mesafe dizisi tanımlandı. Sensör ölçüm sınırları gereği 2 cm altındaki ve 400 cm üzerindeki değerler hatalı kabul edilerek hesaplama dışı bırakıldı.
  * Minimum geçerli mesafe: 15 cm
  * Maksimum geçerli mesafe: 300 cm
@@ -21,14 +21,14 @@ uint8_t, 8 bit genişliğinde işaretsiz bir tam sayı türüdür ve yalnızca 0
 C ve Python Davranış Farkı
  * C Dili: Sabit bellek genişliğine sahip uint8_t (8 bit) kullanıldığında 255 + 1 işlemi taşmaya yol açar ve sonuç 0 olur.
  * Python: Tam sayılar (integer) dinamik bellek yapısına sahiptir ve 8 bit gibi sabit bir üst sınırla kısıtlanmaz; bu yüzden 255 + 1 işleminin sonucu doğrudan 256 olarak hesaplanır.
-Görev 3 – Register Tabanlı LED Sürme (Arduino)
+Görev 3 – Donanimsal led Kontrolu (Arduino)
 Arduino Uno kartının D8, D9, D10 ve D11 dijital pinlerine 4 adet LED bağlantısı gerçekleştirildi.
 Gerçekleştirilen Adımlar
  * DDRB yönlendirme register'ı üzerinden PB0–PB3 pinleri çıkış (output) olarak yapılandırıldı.
  * PORTB register'ına doğrudan değer yazılarak dört LED eşzamanlı olarak açılıp kapatıldı.
  * Sola bit kaydırma (<<) operatörü yardımıyla LED'ler üzerinde yürüyen ışık efekti oluşturuldu.
  * İzlenen bit deseni: 1 → 2 → 4 → 8
-Görev 4 – Donanımsal Register ile Buton Okuma
+Görev 4 – Donanımsal Buton Okuma
 Arduino Uno üzerindeki D2, D3, D4 ve D5 pinlerine dört adet buton entegre edildi.
  * DDRD register'ı aracılığıyla PD2–PD5 pinleri giriş (input) moduna alındı.
  * PORTD register'ı kullanılarak ilgili pinlerin dahili pull-up dirençleri aktif edildi.
@@ -40,5 +40,3 @@ Arduino Uno üzerindeki D2, D3, D4 ve D5 pinlerine dört adet buton entegre edil
    * D4 Butonu ➔ D10 LED
    * D5 Butonu ➔ D11 LED
 Wokwi Simülasyon Bağlantıları
- * Görev 3: https://wokwi.com/projects/482388447974541313
- * Görev 4: https://wokwi.com/projects/482382359765412865
